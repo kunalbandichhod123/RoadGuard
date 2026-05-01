@@ -1,0 +1,125 @@
+/* Modern Design System for RoadGuard Streamlit App */
+
+/* Global App Styling */
+.stApp {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(12px);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+[data-testid="stSidebar"] .css-17lntkn {
+    color: #e2e8f0;
+}
+
+/* Hero Section / Titles */
+h1 {
+    font-size: 3rem !important;
+    font-weight: 800 !important;
+    background: -webkit-linear-gradient(45deg, #38bdf8, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.5rem !important;
+    text-align: center;
+}
+.subtitle-text {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Tabs Styling */
+[data-testid="stTabs"] {
+    margin-top: 1rem;
+}
+[data-testid="stTab"] {
+    background-color: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px 8px 0 0;
+    color: #cbd5e1;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+[data-testid="stTab"][aria-selected="true"] {
+    background-color: rgba(56, 189, 248, 0.1);
+    border-bottom-color: transparent;
+    color: #38bdf8;
+    border-top: 2px solid #38bdf8;
+}
+
+/* Metric Cards (Dashboard) */
+[data-testid="metric-container"] {
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    backdrop-filter: blur(10px);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+[data-testid="metric-container"]:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    border-color: rgba(56, 189, 248, 0.4);
+}
+[data-testid="stMetricValue"] {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #38bdf8;
+}
+[data-testid="stMetricLabel"] {
+    font-size: 1rem;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(90deg, #38bdf8 0%, #818cf8 100%);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    width: 100%;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 14px 0 rgba(56, 189, 248, 0.39);
+}
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px 0 rgba(56, 189, 248, 0.5);
+    background: linear-gradient(90deg, #2ea8e6 0%, #6366f1 100%);
+    color: white;
+    border: none;
+}
+
+/* File Uploader */
+[data-testid="stFileUploadDropzone"] {
+    background-color: rgba(30, 41, 59, 0.4);
+    border: 2px dashed rgba(148, 163, 184, 0.4);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+[data-testid="stFileUploadDropzone"]:hover {
+    background-color: rgba(30, 41, 59, 0.8);
+    border-color: #38bdf8;
+}
+
+/* Image/Video Containers */
+[data-testid="stImage"] > img, [data-testid="stVideo"] > video {
+    border-radius: 12px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Success/Warning/Error boxes */
+.stAlert {
+    border-radius: 8px;
+    border: none;
+}
